@@ -13,10 +13,22 @@ you to use them.
 
 | | |
 | --- | --- |
-| Start | When you accept the repo invite. Your clock starts at your first commit. |
+| Start | When you've made your private copy (see **Get your copy** below). Your clock starts at your first commit. |
 | Build | **90 minutes**, aim to stop there. Going 10–15 min over to finish a thought is fine; say so in `DECISIONS.md`. |
 | Write-up | Up to **15 minutes** more for `DECISIONS.md`, not counted in the 90. |
-| Submit | Open a pull request from your branch into `main` in your copy of the repo. |
+| Submit | Open a pull request from your branch into `main` of your own private copy. |
+
+## Get your copy
+
+1. On this repo's GitHub page, click **Use this template → Create a new repository**.
+2. Create it in your own account and set it to **Private**. Don't fork: forks of a public
+   repo are public.
+3. In your copy, go to **Settings → Collaborators** and add **`parthkhanna150`**, so we
+   can review it.
+4. Clone your copy and work on a branch.
+
+Never open issues or pull requests on this template repo: anything posted there is public.
+All your work goes in your private copy.
 
 ## Setup
 
@@ -97,7 +109,8 @@ the repo so it **can't quietly reintroduce the bug or break the contract**:
   commands, anything you created or used.
 - Don't add infrastructure the task doesn't need (no Redis, Postgres, Celery or Docker).
   You may add Python libraries if you can justify them.
-- Your work must be your own (plus your AI tools). Don't share the exercise.
+- Your work must be your own (plus your AI tools). Don't share the exercise, and keep
+  your copy private, during and after.
 
 ## How we review (so there are no surprises)
 
@@ -107,17 +120,19 @@ the repo so it **can't quietly reintroduce the bug or break the contract**:
 3. **We inject a few small, realistic regressions into your code and run your test
    suite.** If your tests stay green, your guardrails missed them.
 4. We read your git history, your agent config, and `DECISIONS.md`.
-5. Optionally, a short follow-up call to talk through your decisions.
+5. A short call (about 20 minutes) where you walk us through your PR and `DECISIONS.md`.
 
 We don't expect everything done in 90 minutes. A focused, well-tested fix with honest
 notes beats a large untested change.
 
 ## Submit
 
-1. Push your branch and open a PR into `main`.
+1. Push your branch and open a PR into `main` of your private copy. Check that
+   `parthkhanna150` has been added as a collaborator.
 2. Make sure `DECISIONS.md` is filled in.
 3. Optional: a Loom walkthrough of 5 minutes or less, linked in the PR description.
 4. Reply to our email with the PR link.
+5. Book the walkthrough call with the link in our email, for a time after you submit.
 
 Questions during the exercise: email us. If something is ambiguous, make a reasonable
 call, write it down in `DECISIONS.md`, and keep going. That's part of the job.
