@@ -120,7 +120,8 @@ the repo so it **can't quietly reintroduce the bug or break the contract**:
 3. **We inject a few small, realistic regressions into your code and run your test
    suite.** If your tests stay green, your guardrails missed them.
 4. We read your git history, your agent config, and `DECISIONS.md`.
-5. A short call (about 20 minutes) where you walk us through your PR and `DECISIONS.md`.
+5. If you move on, the final round is a call where you walk us through your PR and
+   `DECISIONS.md`.
 
 We don't expect everything done in 90 minutes. A focused, well-tested fix with honest
 notes beats a large untested change.
@@ -132,7 +133,6 @@ notes beats a large untested change.
 2. Make sure `DECISIONS.md` is filled in.
 3. Optional: a Loom walkthrough of 5 minutes or less, linked in the PR description.
 4. Reply to our email with the PR link.
-5. Book the walkthrough call with the link in our email, for a time after you submit.
 
 Questions during the exercise: email us. If something is ambiguous, make a reasonable
 call, write it down in `DECISIONS.md`, and keep going. That's part of the job.
