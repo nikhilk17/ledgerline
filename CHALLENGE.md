@@ -23,7 +23,7 @@ you to use them.
 1. On this repo's GitHub page, click **Use this template → Create a new repository**.
 2. Create it in your own account and set it to **Private**. Don't fork: forks of a public
    repo are public.
-3. In your copy, go to **Settings → Collaborators** and add **`parthkhanna150`**, so we
+3. In your copy, go to **Settings → Collaborators** and add **`opex-reviewer`**, so we
    can review it.
 4. Clone your copy and work on a branch.
 
@@ -129,7 +129,7 @@ notes beats a large untested change.
 ## Submit
 
 1. Push your branch and open a PR into `main` of your private copy. Check that
-   `parthkhanna150` has been added as a collaborator.
+   `opex-reviewer` has been added as a collaborator.
 2. Make sure `DECISIONS.md` is filled in.
 3. Optional: a Loom walkthrough of 5 minutes or less, linked in the PR description.
 4. Reply to our email with the PR link.

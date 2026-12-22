@@ -2,7 +2,7 @@
 
 > **Doing the Opex Labs challenge? Start here.**
 > 1. Click **Use this template → Create a new repository**, in your own account, set to **Private**. Don't fork (forks are public).
-> 2. In your copy: **Settings → Collaborators** → add `parthkhanna150`.
+> 2. In your copy: **Settings → Collaborators** → add `opex-reviewer`.
 > 3. Then read [CHALLENGE.md](CHALLENGE.md). Never open issues or PRs on this repo; it's public.
 
 Ledgerline keeps customer wallet balances for a consumer app. A customer tops up
